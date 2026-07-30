@@ -1,0 +1,325 @@
+<h2>Redesign Visual Style and Color Scheme</h2>
+<p class="subtitle">
+  Select a new theme direction. This will define the visual style in <code>DESIGN.md</code>, the
+  Tailwind configuration, and the Tauri React app shell.
+</p>
+
+<div class="options">
+  <div class="option" data-choice="mossy-obsidian" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Mossy Obsidian Terminal (Recommended)</h3>
+      <p>
+        A natural, deep forest-obsidian dark theme. Avoids generic cyan. Uses organic matte
+        eucalyptus green accents and subtle brassy amber stats.
+      </p>
+
+      <!-- Mini Mockup -->
+      <div
+        class="theme-preview mossy-theme"
+        style="
+          margin-top: 1rem;
+          border-radius: 8px;
+          border: 1px solid oklch(0.18 0.012 160);
+          background: oklch(0.07 0.004 160);
+          padding: 0.75rem;
+          font-family: sans-serif;
+          display: flex;
+          gap: 0.5rem;
+          height: 100px;
+        "
+      >
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.11 0.008 160);
+            border-radius: 4px;
+            border: 1px solid oklch(0.18 0.012 160);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 6px; width: 60%; background: oklch(0.65 0.01 160); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 10px; width: 90%; background: oklch(0.62 0.13 160); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 45%; background: oklch(0.65 0.01 160); border-radius: 2px"
+          ></div>
+        </div>
+        <div
+          style="
+            flex: 1;
+            background: oklch(0.07 0.004 160);
+            border-radius: 4px;
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div
+            style="height: 10px; width: 35%; background: oklch(0.62 0.13 160); border-radius: 2px"
+          ></div>
+          <div
+            style="
+              height: 40px;
+              border-radius: 4px;
+              border: 1px dashed oklch(0.18 0.012 160);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 10px;
+              color: oklch(0.65 0.01 160);
+            "
+          >
+            Chat Workspace
+          </div>
+          <div
+            style="
+              height: 12px;
+              background: oklch(0.11 0.008 160);
+              border-radius: 4px;
+              border: 1px solid oklch(0.18 0.012 160);
+            "
+          ></div>
+        </div>
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.11 0.008 160);
+            border-radius: 4px;
+            border: 1px solid oklch(0.18 0.012 160);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 8px; width: 80%; background: oklch(0.72 0.13 80); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 50%; background: oklch(0.65 0.01 160); border-radius: 2px"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="midnight-amethyst" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Midnight Amethyst</h3>
+      <p>
+        Sleek, deep velvet purple background with bright amethyst and neon highlights. Elegant,
+        vibrant, and highly immersive.
+      </p>
+
+      <!-- Mini Mockup -->
+      <div
+        class="theme-preview amethyst-theme"
+        style="
+          margin-top: 1rem;
+          border-radius: 8px;
+          border: 1px solid oklch(0.18 0.015 280);
+          background: oklch(0.06 0.006 280);
+          padding: 0.75rem;
+          font-family: sans-serif;
+          display: flex;
+          gap: 0.5rem;
+          height: 100px;
+        "
+      >
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.11 0.01 280);
+            border-radius: 4px;
+            border: 1px solid oklch(0.18 0.015 280);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 6px; width: 60%; background: oklch(0.65 0.01 280); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 10px; width: 90%; background: oklch(0.6 0.16 280); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 45%; background: oklch(0.65 0.01 280); border-radius: 2px"
+          ></div>
+        </div>
+        <div
+          style="
+            flex: 1;
+            background: oklch(0.06 0.006 280);
+            border-radius: 4px;
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div
+            style="height: 10px; width: 35%; background: oklch(0.6 0.16 280); border-radius: 2px"
+          ></div>
+          <div
+            style="
+              height: 40px;
+              border-radius: 4px;
+              border: 1px dashed oklch(0.18 0.015 280);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 10px;
+              color: oklch(0.65 0.01 280);
+            "
+          >
+            Chat Workspace
+          </div>
+          <div
+            style="
+              height: 12px;
+              background: oklch(0.11 0.01 280);
+              border-radius: 4px;
+              border: 1px solid oklch(0.18 0.015 280);
+            "
+          ></div>
+        </div>
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.11 0.01 280);
+            border-radius: 4px;
+            border: 1px solid oklch(0.18 0.015 280);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 8px; width: 80%; background: oklch(0.7 0.15 320); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 50%; background: oklch(0.65 0.01 280); border-radius: 2px"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="neo-mono-graphite" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Neo-Mono Graphite</h3>
+      <p>
+        A pure, high-contrast monochrome steel and graphite gray layout. No hue tints. Extremely
+        clean, focusing purely on content with solid line layouts.
+      </p>
+
+      <!-- Mini Mockup -->
+      <div
+        class="theme-preview mono-theme"
+        style="
+          margin-top: 1rem;
+          border-radius: 8px;
+          border: 1px solid oklch(0.2 0.002 240);
+          background: oklch(0.08 0 0);
+          padding: 0.75rem;
+          font-family: sans-serif;
+          display: flex;
+          gap: 0.5rem;
+          height: 100px;
+        "
+      >
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.13 0.002 240);
+            border-radius: 4px;
+            border: 1px solid oklch(0.2 0.002 240);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 6px; width: 60%; background: oklch(0.4 0.005 240); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 10px; width: 90%; background: oklch(0.98 0 0); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 45%; background: oklch(0.4 0.005 240); border-radius: 2px"
+          ></div>
+        </div>
+        <div
+          style="
+            flex: 1;
+            background: oklch(0.08 0 0);
+            border-radius: 4px;
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div
+            style="height: 10px; width: 35%; background: oklch(0.98 0 0); border-radius: 2px"
+          ></div>
+          <div
+            style="
+              height: 40px;
+              border-radius: 4px;
+              border: 1px dashed oklch(0.2 0.002 240);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 10px;
+              color: oklch(0.4 0.005 240);
+            "
+          >
+            Chat Workspace
+          </div>
+          <div
+            style="
+              height: 12px;
+              background: oklch(0.13 0.002 240);
+              border-radius: 4px;
+              border: 1px solid oklch(0.2 0.002 240);
+            "
+          ></div>
+        </div>
+        <div
+          style="
+            width: 25%;
+            background: oklch(0.13 0.002 240);
+            border-radius: 4px;
+            border: 1px solid oklch(0.2 0.002 240);
+            padding: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+          "
+        >
+          <div
+            style="height: 8px; width: 80%; background: oklch(0.98 0 0); border-radius: 2px"
+          ></div>
+          <div
+            style="height: 6px; width: 50%; background: oklch(0.4 0.005 240); border-radius: 2px"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

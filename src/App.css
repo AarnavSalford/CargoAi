@@ -1,0 +1,283 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@source "../node_modules/streamdown/dist/*.js";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem; /* Increased for more rounded corners */
+  --background: oklch(0.99 0.005 250);
+  --foreground: oklch(0.12 0.01 250);
+  --card: oklch(0.96 0.005 250);
+  --card-foreground: oklch(0.12 0.01 250);
+  --popover: oklch(0.96 0.005 250);
+  --popover-foreground: oklch(0.12 0.01 250);
+  --primary: oklch(0.08 0 0);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.92 0.005 250);
+  --secondary-foreground: oklch(0.12 0.01 250);
+  --muted: oklch(0.92 0.005 250);
+  --muted-foreground: oklch(0.45 0.01 250);
+  --accent: oklch(0.9 0.01 250);
+  --accent-foreground: oklch(0.12 0.01 250);
+  --destructive: oklch(0.6 0.2 25);
+  --border: oklch(0.89 0.01 250);
+  --input: oklch(0.89 0.01 250);
+  --ring: oklch(0.55 0.18 250);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.96 0.005 250);
+  --sidebar-foreground: oklch(0.12 0.01 250);
+  --sidebar-primary: oklch(0.08 0 0);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.9 0.01 250);
+  --sidebar-accent-foreground: oklch(0.12 0.01 250);
+  --sidebar-border: oklch(0.89 0.01 250);
+  --sidebar-ring: oklch(0.55 0.18 250);
+}
+
+.dark {
+  --background: #0f0f11c8;
+  --foreground: oklch(0.98 0 0);
+  --card: #131315aa;
+  --card-foreground: oklch(0.98 0 0);
+  --popover: #131315e0;
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.98 0 0);
+  --primary-foreground: oklch(0.08 0 0);
+  --secondary: #18181c66;
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: #18181c66;
+  --muted-foreground: #7c7c88;
+  --accent: #18181c66;
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.62 0.17 28);
+  --border: rgba(255, 255, 255, 0.06);
+  --input: rgba(255, 255, 255, 0.04);
+  --ring: oklch(0.4 0 0);
+  --sidebar: #09090bd8;
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.98 0 0);
+  --sidebar-primary-foreground: oklch(0.08 0 0);
+  --sidebar-accent: rgba(255, 255, 255, 0.05);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: rgba(255, 255, 255, 0.04);
+  --sidebar-ring: oklch(0.4 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body {
+    background-color: transparent !important;
+    background: transparent !important;
+  }
+  body {
+    @apply text-foreground;
+    font-family:
+      "Geist",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+    font-size: 14.5px;
+    letter-spacing: -0.012em;
+  }
+}
+
+/* Custom Monospace Utility */
+.font-mono {
+  font-family: "Geist Mono", "JetBrains Mono", ui-monospace, monospace !important;
+  font-size: 13.5px;
+  letter-spacing: -0.015em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* Custom easing curve animations */
+.ease-out-expo {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slide-up-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up-fade {
+  animation: slide-up-fade 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .animate-slide-up-fade {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Codex UI Additions */
+
+/* Git Diff Viewer */
+.diff-container {
+  @apply border border-border bg-black/20 rounded-lg overflow-hidden font-mono text-[13px] select-text;
+}
+.diff-header {
+  @apply bg-card px-3 py-1.5 border-b border-border flex items-center justify-between text-[11px] text-muted-foreground;
+}
+.diff-scroller {
+  @apply overflow-x-auto overflow-y-auto max-h-[400px];
+}
+.diff-row {
+  @apply flex items-stretch min-w-full leading-5 transition-colors hover:bg-secondary/10;
+}
+.diff-num {
+  @apply w-10 text-right pr-2 text-muted-foreground/40 border-r border-border/40 select-none bg-card/25 shrink-0;
+}
+.diff-content {
+  @apply pl-3 pr-4 whitespace-pre shrink-0 text-white font-mono;
+}
+.diff-row-addition {
+  background-color: oklch(0.2 0.12 140 / 0.15) !important;
+}
+.diff-row-addition .diff-content {
+  color: oklch(0.75 0.15 140) !important;
+}
+.diff-row-addition .diff-num {
+  background-color: oklch(0.2 0.12 140 / 0.1) !important;
+  color: oklch(0.75 0.15 140 / 0.5) !important;
+}
+.diff-row-deletion {
+  background-color: oklch(0.2 0.15 25 / 0.15) !important;
+}
+.diff-row-deletion .diff-content {
+  color: oklch(0.7 0.15 25) !important;
+}
+.diff-row-deletion .diff-num {
+  background-color: oklch(0.2 0.15 25 / 0.1) !important;
+  color: oklch(0.7 0.15 25 / 0.5) !important;
+}
+
+/* Bottom status bar dropdowns */
+.status-pill {
+  @apply flex items-center gap-1.5 px-2 py-1 rounded hover:bg-secondary/40 text-muted-foreground hover:text-white cursor-pointer select-none transition-colors text-[11px] font-medium border border-transparent hover:border-border;
+}
+
+/* Custom Prompt Input container style to match screenshot */
+.cargo-prompt-container {
+  background-color: rgba(19, 19, 21, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 20px !important;
+  padding: 12px 14px 10px 14px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  width: 100% !important;
+}
+
+.cargo-prompt-container:focus-within {
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Remove default border and backgrounds on the inner InputGroup of the prompt input */
+.cargo-prompt-container [data-slot="input-group"] {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Make sure the text input area fills correctly and fits cleanly */
+.cargo-prompt-container textarea {
+  min-height: 48px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  color: #f3f4f6 !important;
+  font-size: 14px !important;
+}
+
+/* Align prompt input items */
+.cargo-prompt-container [data-slot="input-group-addon"] {
+  border-top: none !important;
+  padding: 0 !important;
+}
